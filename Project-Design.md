@@ -11,7 +11,7 @@ There are a MVC structure inside the folder (lib/bank_web/), where you will find
 Unfortunately I cant afford to set a 100% test coverage, but I made my best to achieve a considerable amount of tests to all the accounts features that we're going to use.
 
 # Models
-The structure/design of our tables goes like this:
+The structure/design of our database goes like this:
 ```
 [accounts table]
 - id
